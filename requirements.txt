@@ -4,3 +4,5 @@ pydantic
 pandas
 streamlit
 pytest
+python-dotenv
+altair
